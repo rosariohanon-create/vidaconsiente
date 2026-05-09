@@ -1,0 +1,340 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Vivanta - Preguntas Estratégicas</title>
+
+  <style>
+    :root {
+      --verde-oliva: #6B6B1F;
+      --verde-claro: #F4F3EA;
+      --verde-texto: #4B4D16;
+      --beige: #FAF9F4;
+      --gris: #777;
+      --blanco: #ffffff;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      padding: 20px;
+      background: var(--verde-claro);
+      font-family: Arial, sans-serif;
+      color: var(--verde-texto);
+      line-height: 1.6;
+    }
+
+    .container {
+      max-width: 850px;
+      margin: auto;
+      background: var(--blanco);
+      border-radius: 22px;
+      padding: 35px;
+      box-shadow: 0 8px 30px rgba(0,0,0,0.08);
+    }
+
+    .logo {
+      text-align: center;
+      margin-bottom: 10px;
+    }
+
+    .logo h1 {
+      font-size: 52px;
+      margin: 0;
+      color: var(--verde-oliva);
+      font-weight: 500;
+      letter-spacing: 1px;
+    }
+
+    .logo p {
+      margin-top: -8px;
+      color: var(--verde-oliva);
+      letter-spacing: 3px;
+      font-size: 13px;
+    }
+
+    h2 {
+      color: var(--verde-oliva);
+      margin-bottom: 12px;
+      font-size: 24px;
+    }
+
+    .intro {
+      text-align: center;
+      margin-bottom: 40px;
+    }
+
+    .intro p {
+      color: var(--gris);
+      max-width: 700px;
+      margin: auto;
+    }
+
+    .question {
+      margin-bottom: 40px;
+      padding-bottom: 28px;
+      border-bottom: 1px solid #e5e5e5;
+    }
+
+    .example {
+      font-size: 14px;
+      color: var(--gris);
+      margin-bottom: 12px;
+      font-style: italic;
+    }
+
+    label {
+      display: block;
+      margin: 10px 0;
+      cursor: pointer;
+    }
+
+    input[type="checkbox"] {
+      margin-right: 10px;
+      accent-color: var(--verde-oliva);
+    }
+
+    textarea,
+    input[type="text"] {
+      width: 100%;
+      margin-top: 12px;
+      padding: 14px;
+      border-radius: 12px;
+      border: 1px solid #d9d9d9;
+      background: #fafafa;
+      font-size: 15px;
+      color: var(--verde-texto);
+    }
+
+    textarea {
+      min-height: 110px;
+      resize: vertical;
+    }
+
+    .highlight-box {
+      background: #f7f6ef;
+      border-left: 5px solid var(--verde-oliva);
+      padding: 18px;
+      border-radius: 12px;
+      margin-bottom: 30px;
+    }
+
+    .highlight-box strong {
+      color: var(--verde-oliva);
+    }
+
+    button {
+      width: 100%;
+      background: var(--verde-oliva);
+      color: white;
+      border: none;
+      padding: 18px;
+      border-radius: 14px;
+      font-size: 18px;
+      font-weight: bold;
+      cursor: pointer;
+      transition: 0.3s;
+      margin-top: 20px;
+    }
+
+    button:hover {
+      background: #565615;
+    }
+
+    .footer-note {
+      margin-top: 25px;
+      text-align: center;
+      color: var(--gris);
+      font-size: 14px;
+    }
+
+    @media(max-width: 768px) {
+      .container {
+        padding: 22px;
+      }
+
+      .logo h1 {
+        font-size: 40px;
+      }
+    }
+
+  </style>
+</head>
+
+<body>
+
+<div class="container">
+
+  <div class="logo">
+    <h1>Vivanta</h1>
+    <p>VIVE VIBRANTE</p>
+  </div>
+
+  <div class="intro">
+    <h2>Preguntas Estratégicas</h2>
+    <p>
+      Este formulario ayudará a definir la estrategia futura de Vivanta y Vida Consciente con las Sissies.
+      La meta es entender cómo construir la marca líder de vida consciente y productos non-toxic en Nicaragua.
+    </p>
+  </div>
+
+  <div class="highlight-box">
+    <strong>Contexto actual:</strong><br><br>
+    Vivanta importa productos non-toxic desde Estados Unidos para ofrecer alternativas más conscientes,
+    saludables y seguras al mercado de Nicaragua.
+    <br><br>
+    Vida Consciente con las Sissies funciona como el canal educativo y comunidad que ayuda a las personas
+    a entender cómo comenzar una vida más limpia y consciente sin perfección ni extremos.
+  </div>
+
+  <form id="vivantaForm">
+
+    <div class="question">
+      <h2>1. ¿Qué problema principal quiere resolver Vivanta?</h2>
+
+      <div class="example">
+        Ejemplo: reducir tóxicos cotidianos, ayudar a vivir más consciente, simplificar el wellness.
+      </div>
+
+      <label><input type="checkbox" name="problema" value="Reducir exposición a tóxicos">Reducir exposición a tóxicos</label>
+
+      <label><input type="checkbox" name="problema" value="Educar sobre vida consciente">Educar sobre vida consciente</label>
+
+      <label><input type="checkbox" name="problema" value="Ayudar a tomar mejores decisiones">Ayudar a tomar mejores decisiones</label>
+
+      <label><input type="checkbox" name="problema" value="Ofrecer productos más seguros">Ofrecer productos más seguros</label>
+
+      <textarea name="problemaComentarios" placeholder="Agregar comentarios o explicar más..."></textarea>
+    </div>
+
+    <div class="question">
+      <h2>2. ¿Quién es el cliente ideal?</h2>
+
+      <div class="example">
+        Ejemplo: mujeres jóvenes, familias, personas interesadas en bienestar y salud.
+      </div>
+
+      <label><input type="checkbox" name="cliente" value="Mujeres jóvenes">Mujeres jóvenes</label>
+
+      <label><input type="checkbox" name="cliente" value="Mamás y familias">Mamás y familias</label>
+
+      <label><input type="checkbox" name="cliente" value="Personas interesadas en wellness">Personas interesadas en wellness</label>
+
+      <label><input type="checkbox" name="cliente" value="Personas empezando una vida saludable">Personas empezando una vida saludable</label>
+
+      <textarea name="clienteComentarios" placeholder="Describir mejor al cliente ideal..."></textarea>
+    </div>
+
+    <div class="question">
+      <h2>3. ¿Qué hace diferente a Vivanta hoy?</h2>
+
+      <label><input type="checkbox" name="diferencia" value="Productos importados de USA">Productos importados de USA</label>
+
+      <label><input type="checkbox" name="diferencia" value="Educación cercana">Educación cercana</label>
+
+      <label><input type="checkbox" name="diferencia" value="Curaduría non-toxic">Curaduría non-toxic</label>
+
+      <label><input type="checkbox" name="diferencia" value="Marca humana y familiar">Marca humana y familiar</label>
+
+      <textarea name="diferenciaComentarios" placeholder="¿Qué creen que hace única la marca?"></textarea>
+    </div>
+
+    <div class="question">
+      <h2>4. ¿Cuál es la visión de Vivanta en 3-5 años?</h2>
+
+      <div class="example">
+        Ejemplo: ser la referencia de vida consciente en Nicaragua o Centroamérica.
+      </div>
+
+      <label><input type="checkbox" name="vision" value="Ser líderes en Nicaragua">Ser líderes en Nicaragua</label>
+
+      <label><input type="checkbox" name="vision" value="Expandirse a Centroamérica">Expandirse a Centroamérica</label>
+
+      <label><input type="checkbox" name="vision" value="Crear una comunidad fuerte">Crear una comunidad fuerte</label>
+
+      <label><input type="checkbox" name="vision" value="Tener productos propios">Tener productos propios</label>
+
+      <textarea name="visionComentarios" placeholder="Describan cómo imaginan Vivanta en el futuro..."></textarea>
+    </div>
+
+    <div class="question">
+      <h2>5. ¿Cuáles son los mayores retos hoy?</h2>
+
+      <label><input type="checkbox" name="retos" value="Educar al mercado">Educar al mercado</label>
+
+      <label><input type="checkbox" name="retos" value="Competencia por precio">Competencia por precio</label>
+
+      <label><input type="checkbox" name="retos" value="Importación de productos">Importación de productos</label>
+
+      <label><input type="checkbox" name="retos" value="Crear confianza">Crear confianza</label>
+
+      <textarea name="retosComentarios" placeholder="Explicar otros retos o preocupaciones..."></textarea>
+    </div>
+
+    <div class="question">
+      <h2>6. ¿Qué tipo de relación quieren construir con la comunidad?</h2>
+
+      <label><input type="checkbox" name="comunidad" value="Educativa">Educativa</label>
+
+      <label><input type="checkbox" name="comunidad" value="Inspiracional">Inspiracional</label>
+
+      <label><input type="checkbox" name="comunidad" value="Cercana y humana">Cercana y humana</label>
+
+      <label><input type="checkbox" name="comunidad" value="Lifestyle wellness">Lifestyle wellness</label>
+
+      <textarea name="comunidadComentarios" placeholder="¿Cómo quieren que las personas se sientan con Vivanta?"></textarea>
+    </div>
+
+    <button type="button" onclick="enviarWhatsApp()">
+      Enviar respuestas por WhatsApp
+    </button>
+
+    <div class="footer-note">
+      Vivanta • Vive Vibrante
+    </div>
+
+  </form>
+
+</div>
+
+<script>
+
+function enviarWhatsApp() {
+
+  const form = document.getElementById("vivantaForm");
+  const data = new FormData(form);
+
+  function getChecked(name) {
+    return data.getAll(name).join(", ") || "Sin respuesta";
+  }
+
+  let mensaje = `🌿 RESPUESTAS ESTRATÉGICAS VIVANTA 🌿%0A%0A`;
+
+  mensaje += `1. Problema principal:%0A${getChecked("problema")}%0AComentarios: ${data.get("problemaComentarios") || "Sin comentarios"}%0A%0A`;
+
+  mensaje += `2. Cliente ideal:%0A${getChecked("cliente")}%0AComentarios: ${data.get("clienteComentarios") || "Sin comentarios"}%0A%0A`;
+
+  mensaje += `3. Diferenciación:%0A${getChecked("diferencia")}%0AComentarios: ${data.get("diferenciaComentarios") || "Sin comentarios"}%0A%0A`;
+
+  mensaje += `4. Visión futura:%0A${getChecked("vision")}%0AComentarios: ${data.get("visionComentarios") || "Sin comentarios"}%0A%0A`;
+
+  mensaje += `5. Retos:%0A${getChecked("retos")}%0AComentarios: ${data.get("retosComentarios") || "Sin comentarios"}%0A%0A`;
+
+  mensaje += `6. Relación con comunidad:%0A${getChecked("comunidad")}%0AComentarios: ${data.get("comunidadComentarios") || "Sin comentarios"}%0A%0A`;
+
+  const telefono = "50587592631";
+
+  const url = `https://wa.me/${telefono}?text=${mensaje}`;
+
+  window.open(url, "_blank");
+
+}
+
+</script>
+
+</body>
+</html>
